@@ -1,22 +1,17 @@
-### Hi, I'm Vaidik 👋
+## Vaidik Sharma
 
-Currently building production AI agents at **TrueFirms**: LLMs, RAG and OCR document pipelines, shipped with FastAPI, Postgres, Docker and CI/CD on Azure and AWS. Based in Indore, India.
+AI Engineer at TrueFirms, Indore, India. I design and deploy AI agents and document-processing systems using LLMs, RAG and OCR, with FastAPI, PostgreSQL, Docker and CI/CD on Azure and AWS.
 
-I take on a few freelance projects: agents, document extraction and RAG chatbots.
-Email me at [vaidik627@gmail.com](mailto:vaidik627@gmail.com) or find me on [LinkedIn](https://www.linkedin.com/in/vaidik-sharma-a5b629315).
+I'm open to full-time roles and freelance work. You can reach me at [vaidik627@gmail.com](mailto:vaidik627@gmail.com) or on [LinkedIn](https://www.linkedin.com/in/vaidik-sharma-a5b629315).
 
-#### Selected work
+### Selected projects
 
-[**ResumeAI**](https://github.com/vaidik627/AI_Resume_Builder): six AI career tools in one app, built for the IBM PBEL GenAI internship
+- [**ResumeAI**](https://github.com/vaidik627/AI_Resume_Builder): full-stack app with six AI-assisted career tools, built for the IBM PBEL Generative AI internship
+- [**Autonomous Data Quality Engine**](https://github.com/vaidik627/Autonomous-_data_Quality_Engine): Java, Python, C++ and React services for dataset validation and anomaly detection
+- [**StreamSegments**](https://github.com/vaidik627/StreamSegments-Content-Clustering-Discovery): K-means content clustering and recommendations ([live demo](https://netflixclustering-axuw97urcfptbkdgfk4c5d.streamlit.app/))
+- [**Web Scraper**](https://github.com/vaidik627/web-scraper-): multi-threaded Flask scraper with configurable depth and extraction
+- [**CapitalMap**](https://github.com/vaidik627/CapitalMap-ML-Powered-Real-Estate-Deal-Finder) and [**GeoVal Advisor**](https://github.com/vaidik627/GeoVal-Advisor-Location-Aware-AI-Suggestions): machine learning for real-estate deals and location-based valuation
 
-[**Data Quality Engine**](https://github.com/vaidik627/Autonomous-_data_Quality_Engine): Java, Python, C++ and React services that validate datasets and catch anomalies
+### Skills
 
-[**StreamSegments**](https://github.com/vaidik627/StreamSegments-Content-Clustering-Discovery): K-means content recommender, [live demo](https://netflixclustering-axuw97urcfptbkdgfk4c5d.streamlit.app/)
-
-[**Web scraper**](https://github.com/vaidik627/web-scraper-): multi-threaded Flask scraper with depth control
-
-[**CapitalMap**](https://github.com/vaidik627/CapitalMap-ML-Powered-Real-Estate-Deal-Finder) and [**GeoVal Advisor**](https://github.com/vaidik627/GeoVal-Advisor-Location-Aware-AI-Suggestions): ML notebooks on real-estate deals and location-based valuation
-
-#### Stack
-
-Python · FastAPI · Flask · PostgreSQL · Docker · AWS · Azure · scikit-learn · Java · React
+Python, FastAPI, Flask, PostgreSQL, Docker, Git, AWS, Azure, scikit-learn, Java, React. LLMs, RAG, OCR, NLP.
