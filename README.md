@@ -1,80 +1,48 @@
-<div align="center">
+# Vaidik Sharma
 
-# Hi, I'm Vaidik Sharma 👋
+I'm an AI engineer based in Indore, India. Right now I work at TrueFirms, where I build AI agents that read documents, call tools and run workflows without someone babysitting them. Most of my day is Python, FastAPI, Postgres and getting things deployed on Azure and AWS.
 
-### AI Agent Engineer · LLMs · RAG · OCR · Production AI on Azure & AWS
+I got here through data science. I started with clustering and regression models, moved into NLP, and then into LLMs, RAG and OCR once I saw how much real business work is just "get the data out of this messy PDF and do something sensible with it." That's the problem I enjoy most.
 
-*I build AI systems that move from demo to production: reliable agents, document intelligence and the APIs and pipelines behind them.*
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Vaidik%20Sharma-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vaidik-sharma-a5b629315)
-[![Email](https://img.shields.io/badge/Email-vaidik627%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vaidik627@gmail.com)
-![Open to freelance](https://img.shields.io/badge/Open%20to-Freelance%20AI%20Projects-2ea44f?style=for-the-badge)
-
-</div>
+[LinkedIn](https://www.linkedin.com/in/vaidik-sharma-a5b629315) · [vaidik627@gmail.com](mailto:vaidik627@gmail.com)
 
 ---
 
-## 🚀 What I do
+## What I'm working on
 
-- 🤖 **AI agents:** designing and shipping production-ready agent systems with deterministic LLM programming, tool integrations and automation workflows
-- 📄 **Document intelligence:** OCR plus LLM reasoning pipelines that turn messy documents into structured, usable data at scale
-- 🔎 **RAG systems:** retrieval-augmented generation for accurate, grounded answers over your own data
-- ⚙️ **Backend and APIs:** FastAPI and Flask services backed by PostgreSQL
-- ☁️ **Deployment:** Docker, CI/CD, Amazon ECS and Microsoft Azure
+- Agent systems that behave predictably in production: deterministic LLM programming, tool calls, retries and tests around them
+- Document pipelines that combine OCR with LLM reasoning and write clean records to Postgres
+- RAG over private data, with a focus on answers you can trace back to a source
+- Shipping it: Docker, CI/CD, Amazon ECS and Azure
 
-Currently working as an **AI Agent Architect at TrueFirms** (Indore, India) 📍
+## Projects
 
-## 🧰 Tech stack
+**[ResumeAI](https://github.com/vaidik627/AI_Resume_Builder)**
+A full-stack app that bundles six career tools, including ATS-friendly resume generation, behind one interface. I built it for the IBM PBEL Generative AI internship.
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white)
-![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+**[Autonomous Data Quality Engine](https://github.com/vaidik627/Autonomous-_data_Quality_Engine)**
+Checks the quality of large datasets continuously. A Spring Boot service runs rule-based validation, a Python service flags anomalies with ML, a C++ scanner handles fast parsing, and a React dashboard shows the results.
 
-**AI/ML:** LLMs · RAG · OCR · NLP · Deep Learning · Clustering · Regression
-**Engineering:** REST APIs · CI/CD · Microservices · Data pipelines · RBAC
+**[StreamSegments](https://github.com/vaidik627/StreamSegments-Content-Clustering-Discovery)** ([live demo](https://netflixclustering-axuw97urcfptbkdgfk4c5d.streamlit.app/))
+Clusters Netflix titles with K-means and recommends similar content based on what you pick.
 
-## ⭐ Featured projects
+**[Web scraper](https://github.com/vaidik627/web-scraper-)**
+A multi-threaded scraper with a small Flask UI where you choose how deep to crawl and which parts of a page to extract.
 
-| Project | What it is | Stack |
-|---|---|---|
-| [**ResumeAI**](https://github.com/vaidik627/AI_Resume_Builder) | Full-stack GenAI platform with six career tools in one app (ATS-optimized resumes and more), built during the IBM PBEL Generative AI internship | JavaScript · GenAI |
-| [**Autonomous Data Quality Engine**](https://github.com/vaidik627/Autonomous-_data_Quality_Engine) | Microservice system that continuously checks dataset quality with rule-based validation, ML and anomaly detection | Java/Spring Boot · Python · C++ · React |
-| [**StreamSegments**](https://github.com/vaidik627/StreamSegments-Content-Clustering-Discovery) | Netflix content clustering and recommendation app, with a [**live demo**](https://netflixclustering-axuw97urcfptbkdgfk4c5d.streamlit.app/) | Python · K-means · Streamlit |
-| [**High-Speed Web Scraper**](https://github.com/vaidik627/web-scraper-) | Multi-threaded scraper with a dynamic UI, user-controlled depth and section-based extraction | Python · Flask |
-| [**CapitalMap**](https://github.com/vaidik627/CapitalMap-ML-Powered-Real-Estate-Deal-Finder) | ML-powered real-estate deal finder | Python · ML |
-| [**GeoVal Advisor**](https://github.com/vaidik627/GeoVal-Advisor-Location-Aware-AI-Suggestions) | Location-aware AI suggestions | Python · ML |
+**[CapitalMap](https://github.com/vaidik627/CapitalMap-ML-Powered-Real-Estate-Deal-Finder)** and **[GeoVal Advisor](https://github.com/vaidik627/GeoVal-Advisor-Location-Aware-AI-Suggestions)**
+Two ML notebooks on real-estate deals and location-based valuation.
 
-## 🧭 Experience at a glance
+## Tools I use
 
-- **AI Agent Architect, TrueFirms** (2026 to present): production AI agents, RAG pipelines and OCR document processing, deployed on ECS and Azure with CI/CD
-- **Data Analyst, Edunet Foundation** (2025): conversational dashboards and NLP over text data
-- **Software Development Trainee, IntrnForte** (2025): Java systems, an ML stock-prediction model, and DSA
+Python, FastAPI, Flask, PostgreSQL, Docker, Git, AWS (ECS, EC2), Azure (Functions), scikit-learn, Java, React.
 
-🎓 B.Tech in Computer Science (Data Science), Shri Vaishnav Vidyapeeth Vishwavidyalaya, Indore
+On the AI side: LLM APIs, RAG, OCR, NLP, clustering and regression.
 
-## 🤝 Work with me
+## Background
 
-I'm open to **freelance AI projects**, such as:
+B.Tech in Computer Science (Data Science) at Shri Vaishnav Vidyapeeth Vishwavidyalaya, Indore.
+Before TrueFirms I did a data analyst stint at Edunet Foundation (conversational dashboards over text data) and a software trainee role at IntrnForte (Java, DSA, and a stock prediction model in scikit-learn).
 
-- LLM-powered agents and workflow automation
-- Document and OCR extraction pipelines
-- RAG chatbots over your own data
-- Python/FastAPI backends and cloud deployment
+## Freelance
 
-**📬 Email me at [vaidik627@gmail.com](mailto:vaidik627@gmail.com) or message me on [LinkedIn](https://www.linkedin.com/in/vaidik-sharma-a5b629315).** Tell me what you're building and I'll reply with next steps.
-
----
-
-<div align="center">
-
-*Always learning, always shipping. ✨*
-
-</div>
+I take on a limited number of freelance projects: LLM agents, document extraction, RAG chatbots, and the Python backends that go with them. If you have something in mind, email me with a short description of what you're building and I'll tell you honestly whether I can help and roughly how long it would take.
