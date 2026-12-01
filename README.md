@@ -2,7 +2,7 @@
 
 AI Engineer at TrueFirms, Indore, India. I design and deploy AI agents and document-processing systems using LLMs, RAG and OCR, with FastAPI, PostgreSQL, Docker and CI/CD on Azure and AWS.
 
-I'm open to full-time roles and freelance work. You can reach me at [vaidik627@gmail.com](mailto:vaidik627@gmail.com) or on [LinkedIn](https://www.linkedin.com/in/vaidik-sharma-a5b629315).
+I'm open to full-time roles and freelance engagements. The best way to reach me is by email at [vaidik627@gmail.com](mailto:vaidik627@gmail.com) or through [LinkedIn](https://www.linkedin.com/in/vaidik-sharma-a5b629315).
 
 ### Selected projects
 
