@@ -4,7 +4,16 @@ AI Engineer at TrueFirms, Indore, India. I design and deploy AI agents and docum
 
 I'm open to full-time roles and freelance engagements. The best way to reach me is by email at [vaidik627@gmail.com](mailto:vaidik627@gmail.com) or through [LinkedIn](https://www.linkedin.com/in/vaidik-sharma-a5b629315).
 
-### Selected projects
+### Data engineering
+
+Clean-room projects built on synthetic data, each with tests and CI, and each one tested on PostgreSQL.
+
+- [**Resilient Portal Scraper**](https://github.com/vaidik627/resilient-portal-scraper): multi-tenant scraper that survives 503s, rate limits, expiring sessions and maintenance pages, with resumable runs and encrypted credentials
+- [**Multi-Tenant ETL Pipeline**](https://github.com/vaidik627/multi-tenant-etl-pipeline): incremental loads with a tenant registry, watermarks, idempotent upserts, token refresh and preflight checks
+- [**API Ingestion: Bronze to Silver**](https://github.com/vaidik627/api-ingestion-bronze-silver): resumable ingestion to hashed files, data contracts, schema drift handling, quarantine, and rebuilds without calling the API
+- [**Analytics Views Layer**](https://github.com/vaidik627/analytics-views-layer): per-source views, a unified layer and rolling materialized views in PostgreSQL, with transactional rebuilds and data-quality checks
+
+### AI and machine learning
 
 - [**ResumeAI**](https://github.com/vaidik627/AI_Resume_Builder): full-stack app with six AI-assisted career tools, built for the IBM PBEL Generative AI internship
 - [**Autonomous Data Quality Engine**](https://github.com/vaidik627/Autonomous-_data_Quality_Engine): Java, Python, C++ and React services for dataset validation and anomaly detection
