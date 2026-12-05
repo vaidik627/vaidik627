@@ -12,9 +12,11 @@ Clean-room projects built on synthetic data, each with tests and CI, and each on
 - [**Multi-Tenant ETL Pipeline**](https://github.com/vaidik627/multi-tenant-etl-pipeline): incremental loads with a tenant registry, watermarks, idempotent upserts, token refresh and preflight checks
 - [**API Ingestion: Bronze to Silver**](https://github.com/vaidik627/api-ingestion-bronze-silver): resumable ingestion to hashed files, data contracts, schema drift handling, quarantine, and rebuilds without calling the API
 - [**Analytics Views Layer**](https://github.com/vaidik627/analytics-views-layer): per-source views, a unified layer and rolling materialized views in PostgreSQL, with transactional rebuilds and data-quality checks
+- [**Excel Report Engine**](https://github.com/vaidik627/excel-report-engine): JSON report templates turned into safe SQL and streamed into formatted `.xlsx` files in constant memory, with a background jobs API
 
 ### AI and machine learning
 
+- **CIM Financial Analyzer** (client project, private repository): upload a large CIM PDF, extract the financial tables, use an LLM to pull EBITDA, adjustments and other metrics, produce an invest or pass analysis, and export a filled Excel model. Python, Flask, pdfplumber, OCR, Anthropic Claude, Supabase
 - [**ResumeAI**](https://github.com/vaidik627/AI_Resume_Builder): full-stack app with six AI-assisted career tools, built for the IBM PBEL Generative AI internship
 - [**Autonomous Data Quality Engine**](https://github.com/vaidik627/Autonomous-_data_Quality_Engine): Java, Python, C++ and React services for dataset validation and anomaly detection
 - [**StreamSegments**](https://github.com/vaidik627/StreamSegments-Content-Clustering-Discovery): K-means content clustering and recommendations ([live demo](https://netflixclustering-axuw97urcfptbkdgfk4c5d.streamlit.app/))
