@@ -10,7 +10,7 @@
   <a href="https://www.linkedin.com/in/vaidik-sharma-a5b629315"><img src="https://img.shields.io/badge/LinkedIn-Connect-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 </p>
 
-<p align="center"><b>Available for full-time roles and freelance projects.</b><br>Have an AI or data problem to solve? Send me a message.</p>
+<p align="center">Turning messy documents and unreliable data sources into systems people can trust.</p>
 
 ---
 
