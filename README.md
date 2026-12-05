@@ -16,7 +16,7 @@ Clean-room projects built on synthetic data, each with tests and CI, and each on
 
 ### AI and machine learning
 
-- **CIM Financial Analyzer** (client project, private repository): upload a large CIM PDF, extract the financial tables, use an LLM to pull EBITDA, adjustments and other metrics, produce an invest or pass analysis, and export a filled Excel model. Python, Flask, pdfplumber, OCR, Anthropic Claude, Supabase
+- [**CIM Financial Analyzer**](https://github.com/vaidik627/cim-financial-analyzer): upload a large CIM PDF, extract the financial tables, use an LLM to pull EBITDA, adjustments and other metrics, produce an invest or pass analysis, and export a filled Excel model (Flask, pdfplumber, OCR, Claude, Supabase)
 - [**ResumeAI**](https://github.com/vaidik627/AI_Resume_Builder): full-stack app with six AI-assisted career tools, built for the IBM PBEL Generative AI internship
 - [**Autonomous Data Quality Engine**](https://github.com/vaidik627/Autonomous-_data_Quality_Engine): Java, Python, C++ and React services for dataset validation and anomaly detection
 - [**StreamSegments**](https://github.com/vaidik627/StreamSegments-Content-Clustering-Discovery): K-means content clustering and recommendations ([live demo](https://netflixclustering-axuw97urcfptbkdgfk4c5d.streamlit.app/))
